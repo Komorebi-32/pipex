@@ -40,13 +40,7 @@ int	ft_create_pipes(t_cmd *cmd)
 int	ft_fork(t_fdes *fdes, t_cmd *cmd, char *env[])
 {
 	t_cmd	*head;
-	int		status;
-	int		last_status;
-	pid_t	pid;
 
-	pid = 0;
-	status = 0;
-	last_status = 0;
 	head = cmd;
 	while (cmd)
 	{
