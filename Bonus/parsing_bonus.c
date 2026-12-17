@@ -49,7 +49,7 @@ t_fdes	*ft_check_files(char *argv[], int argc)
 		else
 			ft_putstr_fd(": No such file or directory\n", 2);
 	}
-	fdes->fd_outfile = open(argv[argc - 1], O_WRONLY | O_CREAT | O_TRUNC, 777);
+	fdes->fd_outfile = open(argv[argc - 1], O_WRONLY | O_CREAT | O_TRUNC, 0644);
 	if (fdes->fd_outfile == -1)
 	{
 		ft_putstr_fd(argv[argc - 1], 2);
